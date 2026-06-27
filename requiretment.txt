@@ -1,0 +1,9 @@
+opencv-python==4.2.0.34
+opencv-contrib-python==4.2.0.34
+numpy==1.19.5
+scipy==1.5.4
+imutils==0.5.3
+dlib==19.24.2
+gpiozero==2.0.1
+Pillow==9.0.1
+h5py==2.10.0
